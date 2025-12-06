@@ -1,8 +1,8 @@
 # Asg1-ID 
 https://j3rryng.github.io/Asg1-ID/
 
-This webiste is made in persective of a website for 
-This website is intended for a website of Jay Chou, which includes a store, album catalog, info & stories, future shows and socials. This webiste is to promote and create an english platform for fans to get in touch with him, his merchandise and style.
+This website is intended for a website of Jay Chou, which includes a store, album catalog, future shows and socials. This webiste is to promote and create an english platform for fans to get in touch with him, his merchandise and style. Ultimately this website is to generate revenue and to open a window for people to purchase Jay Chou's merchandise. 
+
 This would include a working interface for a online e-commerse store front with intended checkout fuction.
 
 One or two paragraphs providing an overview of your project. Tell us about your project.
@@ -61,13 +61,22 @@ If this section grows too long, you may want to split it off into a separate fil
 
 ### Content
 The information on the concerts was taken from [Wikipedia Carnival World Tour] (https://en.wikipedia.org/wiki/Carnival_World_Tour)
+The information on the product prices was taken from https://www.jay-ms.com/collections/all & https://www.phantacico.com/categories/special?page=1&sort_by=&order_by=&limit=72
 
 ### Media
 The photos used in this site were obtained from:
 Front Poster - https://www.jvrmusic.com/artist/gallery/detail/1156606029425938432?type=
+Products: 
+    - https://www.phantacico.com/products/j-carnival-wuhan-limited-concert-poster-tee
+    - https://www.phantacico.com/products/j-carnival-shanghai-limited-pt1-tee-pink
+    - https://www.phantacico.com/products/ph25w-zd203bk
+    - https://www.jay-ms.com/collections/jayalbum/products/15th-vinyl
+    - https://www.jay-ms.com/collections/jayalbum/products/ep-mv-vcd
+    - https://www.jay-ms.com/products/carnival-2025?variant=42841856835649
 
 ### Acknowledgements
 
 I received inspiration for this project from :
 - https://www.arianagrande.com/
 - https://jaychouconcerttour.com/
+- https://www.jay-ms.com/collections/all
