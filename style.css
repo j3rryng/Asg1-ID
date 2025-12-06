@@ -389,14 +389,134 @@ template {
 .landing-poster {
     width: 100vw;
     height: 100vh;
-    background-image: url("pics/poster.jpg");
+    background: url("pics/poster.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed; /* parallax effect */
 }
 
+/* ====== TOUR SECTION BASE ====== */
+.tour-section {
+    width: 100%;
+    padding: 60px 0 100px;
+    color: white;
+    background: black;
+    background-size: cover;
+}
 
+/* ====== TITLE ====== */
+.tour-title {
+    text-align: center;
+    font-size: 38px;
+    font-family: "Cardo", serif;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 3px;
+    color: #dcdcdc;
+    margin-bottom: 50px;
+}
+
+/* ====== TABLE WRAPPER ====== */
+.tour-table {
+    width: 80%;
+    max-width: 1000px;
+    margin: auto;
+    border-radius: 12px;
+    overflow: hidden;
+    backdrop-filter: blur(3px);
+}
+
+/* ====== HOVER GLOW ROW ====== */
+.tour-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    align-items: center;
+    padding: 25px 5px;
+    transition: 0.25s;
+    position: relative;
+}
+
+.tour-row:hover {
+    background: rgba(255, 255, 255, 0.06);    /* subtle glow backdrop */
+    box-shadow:20px rgba(255, 255, 255, 0.08); /* outer glow */
+}
+
+/* Row separator lines */
+.divider {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.15);
+    width: 100%;
+}
+
+/* ====== TEXT COLUMNS ====== */
+.left {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.date {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.venue {
+    font-size: 16px;
+    opacity: 0.7;
+    text-transform: lowercase;
+}
+
+.middle {
+    font-size: 18px;
+    opacity: 0.8;
+}
+
+/* ====== TICKETS BUTTON ====== */
+.right {
+    text-align: right;
+}
+
+.ticket-btn {
+    background: black;
+    border: none;
+    color: white;
+    padding: 10px 25px;
+    font-size: 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    text-transform: lowercase;
+    letter-spacing: 1px;
+    transition: 0.2s;
+}
+
+.ticket-btn:hover {
+    background: #444;
+}
+
+/* ====== BUTTON AT BOTTOM ====== */
+.bottom-btn-container {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.bottom-btn {
+    background: #000;
+    color: white;
+    padding: 16px 40px;
+    font-size: 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+    letter-spacing: 1px;
+}
+
+.bottom-btn:hover {
+    background: #444;
+    box-shadow: 0 0 25px rgba(255,255,255,0.12);
+    transform: translateY(-3px);
+}
 
 
 

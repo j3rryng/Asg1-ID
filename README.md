@@ -60,12 +60,14 @@ If this section grows too long, you may want to split it off into a separate fil
 ## Credits
 
 ### Content
-- The text for section Y was copied from the [Wikipedia article Z](https://en.wikipedia.org/wiki/Z)
+The information on the concerts was taken from [Wikipedia Carnival World Tour] (https://en.wikipedia.org/wiki/Carnival_World_Tour)
 
 ### Media
-- The photos used in this site were obtained from ...
+The photos used in this site were obtained from:
 Front Poster - https://www.jvrmusic.com/artist/gallery/detail/1156606029425938432?type=
 
 ### Acknowledgements
 
-- I received inspiration for this project from X
+I received inspiration for this project from :
+- https://www.arianagrande.com/
+- https://jaychouconcerttour.com/
