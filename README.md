@@ -1,6 +1,10 @@
 # Asg1-ID 
 https://j3rryng.github.io/Asg1-ID/
 
+This webiste is made in persective of a website for 
+This website is intended for a website of Jay Chou, which includes a store, album catalog, info & stories, future shows and socials. This webiste is to promote and create an english platform for fans to get in touch with him, his merchandise and style.
+This would include a working interface for a online e-commerse store front with intended checkout fuction.
+
 One or two paragraphs providing an overview of your project. Tell us about your project.
 
 Essentially, this part is your sales pitch.
@@ -60,6 +64,7 @@ If this section grows too long, you may want to split it off into a separate fil
 
 ### Media
 - The photos used in this site were obtained from ...
+Front Poster - https://www.jvrmusic.com/artist/gallery/detail/1156606029425938432?type=
 
 ### Acknowledgements
 
