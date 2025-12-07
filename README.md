@@ -1,62 +1,39 @@
 # Asg1-ID 
 https://j3rryng.github.io/Asg1-ID/
 
-This website is intended for a website of Jay Chou, which includes a store, album catalog, future shows and socials. This webiste is to promote and create an english platform for fans to get in touch with him, his merchandise and style. Ultimately this website is to generate revenue and to open a window for people to purchase Jay Chou's merchandise. 
+This website is intended for a website of Jay Chou, which includes a store, album catalog, future shows and socials. This webiste is to promote and create an english platform for fans to get in touch with him, his merchandise and style. Ultimately this website is to generate revenue and to open a window for people to purchase Jay Chou's merchandise. utimaltely the pages is on a one full scale page format. So its more visually appealsing
 
-This would include a working interface for a online e-commerse store front with intended checkout fuction.
-
-One or two paragraphs providing an overview of your project. Tell us about your project.
-
-Essentially, this part is your sales pitch.
+This would include a interface for a online e-commerse store front with intended checkout fuction. However the checkout is only a fraction of what the webiste is intended so there is no login and signup intended.
+I make this website to be of based on the carnival concert theme. 
  
 ## Design Process
  
-Provide us insights about your design process, focusing on who this website is for, what it is that they want to achieve and how your project is the best way to help them achieve these things.
-
-In particular, as part of this section we recommend that you provide a list of User Stories, with the following general structure:
-- As a user type, I want to perform an action, so that I can achieve a goal.
-
-This section is also where you would share links to any wireframes, mockups, diagrams etc. that you created as part of the design process. 
-These files should themselves either be included as a pdf file in the project itself (in an separate directory)
-Include the Adobe XD wireframe as a folder. You can include the XD share url. 
+I made this website under the influence of the recent tour that ended, which i went to the concert, the canival tour. I made the theme to be in dark the colours is nicer than the actual red and gold theme. I made the website that is scolling on page to make it more informational than a multi cross sided platform which could be potentially fully developed. Then move down to the landing page we can see the landing image which is jay chou on a dior advertisement that i thought the colours are really fitting the theme i am going for. Which i used canva to change the logo from golden to silver which is more fitting and appealing to the theme i am going for.
+Even though the show has ended i placed the dates in that i went for during the duration in singapore, if not the information would have been made up, i search from wikipedia the following dates that we was going for. If no dates there, the website is not that nice from my perspective. So currently the show just ended last two weeks ago or so, on the reality the show has ended thus the interface when we clicked into the button. We scroll further down we can see the youtube video which was chosen cause the mv was released last week pior the making of this website. Following the spotify emebed links that are along side the album cover and a graphic of a vinyl behind it, i thick really increase the overall aesthetics of the website created. Then the shop website is made so the image of the items are trasparent and that the things have this effect that is the image will pop up when hovered though.
+The items shop is currently staying at six items as the items is not neccessary deemed as unavailable but most often sold out, so the few items are the items that are on trend for sale rightnow. which the appearal are taken from phantaci which is sounding like "fatasy" one of jaychou's album which is this brand that he opened. So relevant to what the carnival world tour is about. The wireframe is only made for the main index.html as the intended is based on a one scrolling page system. 
+figma wirefram link: https://www.figma.com/design/tbngAbeVpKabmGgPUKkIUr/Untitled?node-id=14-482&t=XyZIRzbYkIvfp0XM-1
 
 ## Features
-
-In this section, you should go over the different parts of your project, and describe each in a sentence or so.
+ The main landing page is with a header that includes a nav bar linking to the other subpages and different section of the webpage. Then moving down we can see a view show dates button which can be clicked and will scroll down to the dates section, then if we click into the tickets or view more dates button we are brought to another page that says the event has ended and there are no more shows. we can click back out. We scroll further down we can see the youtube video which can be played. Following is the spotify links that album can be selected and played too. If we clicked into the 'view more' button we would be redirected to another page that we can view the mv and also the top5 most popular award winning album, that is embeded from spotify. Then come the part of the store which is to for users to click to buy. The user then is redirected to another subpage that the user can checkout and redirected back to the store page. Following below is the subcription section, where users need to input the email that is then validated then the website notification is popped out.Then come the footer which the offical socail links can be accessed, facebook, instagram and youtube. 
  
 ### Existing Features
-- Feature 1 - allows users X to achieve Y, by having them fill out Z
-- ...
 
-In addition, you may also use this section to discuss plans for additional features to be implemented in the future:
+In addition, you may also use this section to discuss plans for additional features to be implemented in the future:\
+- i plan to make this website have a fully work able interface that the checkout include the credit card and user details that is currently not available when checking out.
+- the subpages can be fully developed to be fitting to the main index.html style
+
 
 ### Features Left to Implement
-- Another feature idea
+- Another feature idea is that we can inplement the hisotry of jay chou section
 
 ## Technologies Used
 
-In this section, you should mention all of the languages, frameworks, libraries, and any other tools that you have used to construct this project. For each, provide its name, a link to its official site and a short sentence of why it was used.
-
-- [JQuery](https://jquery.com)
-    - The project uses **JQuery** to simplify DOM manipulation.
+ I used the "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" webiste to access the icons so i do not need to download from third party unofficial sources. This is used for the footer for the links to the jay chou's website.
+ I asked chat gtp for things that i cannot figure out what is wrong, that is the logo iniially was really big and big making the website not usable, user friendly. And i also ask chat gtp what is need for me to create a validation for the email secction.
 
 
 ## Testing
-
-For any scenarios that have not been automated, test the user stories manually and provide as much detail as is relevant. A particularly useful form for describing your testing process is via scenarios, such as:
-
-1. Contact form:
-    1. Go to the "Contact Us" page
-    2. Try to submit the empty form and verify that an error message about the required fields appears
-    3. Try to submit the form with an invalid email address and verify that a relevant error message appears
-    4. Try to submit the form with all inputs valid and verify that a success message appears.
-
-In addition, you should mention in this section how your project looks and works on different browsers and screen sizes.
-
-You should also mention in this section any interesting bugs or problems you discovered during your testing, even if you haven't addressed them yet.
-
-If this section grows too long, you may want to split it off into a separate file and link to it from here.
-
+1. For some reason i cannot add the footer nicely to each of the individual subpages so i make all the pages on the main webpage. whihc the additional pages are js for reference. untimaltely the pages is on a one full scale page format.
 ## Credits
 
 ### Content
@@ -90,6 +67,11 @@ Spotify links:
     - https://open.spotify.com/album/0E5yojmnEdbs68b1wM6Kla
 youtube video:
     -https://www.youtube.com/watch?v=LrabOJbMLy8&list=RDLrabOJbMLy8&start_radio=1
+
+social links: 
+    - https://www.youtube.com/jaychou   
+    - https://www.instagram.com/jaychou/?hl=en
+    - https://www.facebook.com/jay/
 
 ### Acknowledgements
 

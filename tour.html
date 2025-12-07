@@ -1,0 +1,105 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Website description">
+        <title>Home | Jay Chou</title>
+
+        <link rel="stylesheet" href="style.css">
+        <script src="javascript.js" defer></script>
+        <link rel="icon" href="">
+        <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda+SC:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cardo:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+        <style>
+            /* ===== TOUR ENDED NOTICE ===== */
+            .tour-ended-section {
+                width: 100%;
+                padding: 80px 20px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+
+            .tour-ended-box {
+                background: black;
+                color: #fff;
+                border-radius: 14px;
+                padding: 50px 40px;
+                max-width: 100%;
+                text-align: center;
+                box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+            }
+
+            .tour-ended-title {
+                font-size: 2rem;
+                margin-bottom: 20px;
+                font-weight: 600;
+                letter-spacing: 1px;
+            }
+
+            .tour-ended-text {
+                font-size: 1.2rem;
+                line-height: 1.6;
+                opacity: 0.9;
+            }
+
+            /* Responsive */
+            @media (max-width: 600px) {
+                .tour-ended-box {
+                    padding: 40px 25px;
+                }
+                .tour-ended-title {
+                    font-size: 1.6rem;
+                }
+                .tour-ended-text {
+                    font-size: 1rem;
+                }
+            }
+        </style>
+    </head>
+    <!-- ========== HEADER START ========== -->
+    <header class="site-header">
+        <div class="header-inner">
+            <!-- Logo -->
+            <a href="index.html" class="logo">周杰伦</a>  
+
+                <!-- Mobile Hamburger -->
+            <button class="hamburger" id="hamburger" aria-label="Open menu">
+            <span></span><span></span><span></span>
+            </button>
+
+            <!-- Navigation -->
+            <nav class="main-nav" id="mainNav">
+            <ul class="nav-list">
+                <li><a href="index.html#store" class="nav-link">Store</a></li>
+
+                <!-- Dropdown -->
+                <li class="has-dropdown">
+                <a href="collections.html" class="nav-link drop-toggle">Collections ▾</a>
+                <ul class="dropdown">
+                    <li><a href="collections.html#newRelease">NEW RELEASE</a></li>
+                    <li><a href="collections.html#winningAlbum">TOP 5 ALBUMS</a></li>
+                </ul>
+                <li><a href="#" class="nav-link">Tour</a></li>
+                <li><a href="index.html#email" class="nav-link">Subscribe</a></li>
+            </ul>
+            </nav>
+        </div>
+    </header>
+    <body>
+        <section class="tour-ended-section">
+            <div class="tour-ended-box">
+                <h2 class="tour-ended-title">Concert Tour Ended</h2>
+                <p class="tour-ended-text">
+                    Thank you for your support!  
+                    There are currently no upcoming tour dates to display.
+                </p>
+            </div>
+        </section>
+        <div class="bottom-btn-container">
+            <a href="index.html" class="bottom-btn">Go Back</a>
+        </div>
+
+    </body>
+ 
+</html>
