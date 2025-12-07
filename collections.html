@@ -1,0 +1,110 @@
+<!doctype html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Website description">
+        <title>Home | Jay Chou</title>
+
+        <link rel="stylesheet" href="style.css">
+        <script src="javascript.js" defer></script>
+        <link rel="icon" href="">
+        <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda+SC:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cardo:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+        <style>
+            .audio-grid-single {
+                display: grid;
+                grid-template-columns: 1fr;
+                gap: 50px;
+                width: 80%;
+                margin: 0 auto;
+                align-content: center;
+            }
+            .audio-details {
+            text-align: center;
+            flex: 1;
+            }
+        </style>
+    </head>
+
+    <!-- ========== HEADER START ========== -->
+    <header class="site-header">
+    <div class="header-inner">
+        <!-- Logo -->
+        <a href="index.html" class="logo">周杰伦</a>  
+
+            <!-- Mobile Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+        </button>
+
+        <!-- Navigation -->
+        <nav class="main-nav" id="mainNav">
+        <ul class="nav-list">
+            <li><a href="index.html/#store" class="nav-link">Store</a></li>
+
+            <!-- Dropdown -->
+            <li class="has-dropdown">
+            <a href="#" class="nav-link drop-toggle">Collections ▾</a>
+            <ul class="dropdown">
+                <li><a href="#newRelease">NEW RELEASE</a></li>
+                <li><a href="#winningAlbum">TOP 5 ALBUMS</a></li>
+            </ul>
+            </li>
+
+            <!-- Regular links -->
+            <li><a href="#" class="nav-link">Tour</a></li>
+            <li><a href="index.html/#email" class="nav-link">Subscribe</a></li>
+        </ul>
+        </nav>
+    </div>
+    </header>
+    <body>
+        <section id="collections" class="mv-audio-section">
+
+            <h2 class="section-title">collections</h2>
+
+            <!-- YOUTUBE MV -->
+            <div class="mv-wrapper">
+            <h3 class="song-title" id="newRelease">*NEWEST RELEASE*</h3>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/LrabOJbMLy8?si=axmcf4FMz0yrLPOB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            
+            <h2 class="song-title" id="winningAlbum">Top 5 award winning albums</h2>
+        <!-- AUDIO GRID -->
+         <div class="audio-grid-single"></div>
+
+            <!-- TRACK 2 -->
+                <div class="audio-details">
+                    <h3 class="song-title">2001年第2張專輯：《范特西》Jay Chou 2nd album</h3>
+                    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/2QtCt02mqDZBpyDAZW6JzC?utm_source=generator" width="50%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                </div>
+            </div>
+            
+            <!-- TRACK 4 -->
+            <div class="audio-details">
+                <h3 class="song-title">2003年第4張專輯：《葉惠美》Jay Chou 4th album</h3>
+                <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/0E5yojmnEdbs68b1wM6Kla?utm_source=generator" width="50%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div>
+            
+            <!-- TRACK 5 -->
+                <div class="audio-details">
+                    <h3 class="song-title">2004年第5張專輯：《七里香》Jay Chou 5th album</h3>
+                    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/6WdM1OfmVIPuQ56QPmaJIr?utm_source=generator" width="50%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                </div>
+
+            <!-- TRACK 6 -->
+                <div class="audio-details">
+                    <h3 class="song-title">2005年第6張專輯：《11月的蕭邦》Jay Chou 6th album</h3>
+                    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/1TborQGeHwJaEjPnUR9siC?utm_source=generator" width="50%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                </div>
+
+            <!-- TRACK 15 -->
+                <div class="audio-details">
+                    <h3 class="song-title">2022年第15张專輯《最偉大的作品》Jay Chou 15th album</h3>
+                    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/4stTYRQWkrNj9BOJCwuXUT?utm_source=generator" width="50%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+        <div class="bottom-btn-container">
+            <a href="index.html" class="bottom-btn">Go Back</a>
+        </div>
+    </body>

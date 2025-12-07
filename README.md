@@ -86,6 +86,8 @@ Spotify links:
     - https://open.spotify.com/album/2QtCt02mqDZBpyDAZW6JzC
     - https://open.spotify.com/album/5JNrPPT60TzrqBxsY3hn0A
     - https://open.spotify.com/album/1TborQGeHwJaEjPnUR9siC
+    - https://open.spotify.com/album/6WdM1OfmVIPuQ56QPmaJIr
+    - https://open.spotify.com/album/0E5yojmnEdbs68b1wM6Kla
 youtube video:
     -https://www.youtube.com/watch?v=LrabOJbMLy8&list=RDLrabOJbMLy8&start_radio=1
 
