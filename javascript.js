@@ -15,3 +15,9 @@ const mainNav   = document.getElementById('mainNav');
 hamburger.addEventListener('click', () => {
   mainNav.style.display = mainNav.style.display === 'flex' ? 'none' : 'flex';
 });
+
+function scrollToSection() {
+    document.getElementById("tour-section").scrollIntoView({
+        behavior: "smooth"
+    });
+}

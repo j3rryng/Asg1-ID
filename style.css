@@ -22,6 +22,9 @@ html {
 
 body {
   margin: 0;
+  cursor: default;
+  caret-color: transparent;
+  overflow-x: hidden;
 }
 
 /**
@@ -356,7 +359,7 @@ template {
 
 
 /* ---- HEADER BAR ---- */
-.site-header { background: #111; color: #fff; }
+.site-header { background: #000000; color: #fff; }
 .header-inner { max-width: 1100px; margin: auto; display: flex; align-items: center; padding: 0 20px; height: 64px; }
 
 .logo { font-size: 1.4rem; font-weight: bold; color: #fff; text-decoration: none; margin-right: auto; }
@@ -377,23 +380,71 @@ template {
 .hamburger span { height: 4px; background: #fff; border-radius: 2px; }
 
 /* ---- MOBILE ---- */
-@media (max-width: 768px) {
+@media (max-width: 600px) {
   .hamburger { display: flex; }
   .main-nav { position: absolute; top: 64px; left: 0; right: 0; background: #111; display: none; }
   .nav-list { flex-direction: column; align-items: flex-start; }
   .has-dropdown { width: 100%; }
   .dropdown { position: static; background: #1a1a1a; min-width: 100%; }
 }
+.site-header {
+    background: #000000;
+    color: #fff;
+    position: relative;
+    z-index: 9999;   /* always above the landing section */
+}
 
 /* ---- landing poster ----*/
 .landing-poster {
-    width: 100vw;
+    width: 100%;
     height: 100vh;
-    background: url("pics/poster.jpg");
+    background: url("img/landing.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed; /* parallax effect */
+    position: relative;
+    overflow: hidden;  
+}
+.landing-logo {
+    width: 80vw;         
+    max-width: 2000px;    /* never bigger than this */
+    min-width: 180px;    /* never smaller than this */
+    
+    height: auto;        /* keeps aspect ratio */
+
+    position: absolute;
+    left: 50%;
+    top: 30%;
+    transform: translate(-50%, -50%);
+}
+@media (max-width: 600px) {
+    .landing-logo {
+        top: 7%;                   /* move higher */
+        transform: translate(-50%, -35%); /* adjust centering */
+        width: 55vw;                /* optional: make slightly bigger on mobile */
+    }
+}
+.scroll-down-btn {
+    position: absolute;
+    left: 50%;
+    bottom: 100px;
+    transform: translateX(-50%);
+    background: rgba(0,0,0,0.6);
+    color: #fff;
+    border: none;
+    padding: 14px 22px;
+    font-size: 1.2rem;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.5s ease;
+    backdrop-filter: blur(4px);
+}
+
+.scroll-down-btn:hover {
+    background: rgba(255,255,255,0.8);
+    color: #000;
+    transform: translateX(-50%) translateY(-3px);
 }
 
 /* ====== TOUR SECTION BASE ====== */
@@ -518,6 +569,105 @@ template {
     transform: translateY(-3px);
 }
 
+
+/* COLLECTION SECTION */
+.mv-audio-section {
+    padding: 80px 0;
+    text-align: center;
+}
+
+/* TITLE */
+.section-title {
+    font-size: 28px;
+    margin-bottom: 40px;
+    font-weight: 400;
+}
+
+/* MV VIDEO */
+.mv-wrapper {
+    width: 80%;
+    max-width: 900px;
+    margin: 0 auto 60px auto;
+}
+
+.mv-wrapper iframe {
+    width: 100%;
+    height: 450px;
+    border-radius: 10px;
+}
+
+/* AUDIO GRID */
+.audio-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+    width: 80%;
+    margin: 0 auto;
+}
+
+/* AUDIO ITEM LAYOUT */
+.audio-item {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* VINYL + ALBUM OVERLAY */
+.graphics {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    top: 50px;
+}
+
+.vinyl {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    position: absolute;
+    top: -30px;
+    left: -30px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.4);
+}
+
+.vinyl img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.album-cover {
+    width: 120px;
+    height: 120px;
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    border-radius: 4px;
+}
+
+/* AUDIO INFO */
+.audio-info {
+    text-align: left;
+    flex: 1;
+}
+
+.song-title {
+    margin: 0 0 10px 0;
+    font-size: 16px;
+}   
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .audio-grid {
+        grid-template-columns: 1fr;
+    }
+    .audio-item {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
 /* ---- store ---- */
 /* STORE SECTION */
 .store-section {
@@ -622,8 +772,6 @@ template {
         grid-template-columns: 1fr;
     }
 }
-
-
 
 
 

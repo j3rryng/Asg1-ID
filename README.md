@@ -66,6 +66,9 @@ The information on the product prices was taken from https://www.jay-ms.com/coll
 ### Media
 The photos used in this site were obtained from:
 Front Poster - https://www.jvrmusic.com/artist/gallery/detail/1156606029425938432?type=
+Landing image - https://popspoken.com/music/2023/12/jay-chou-named-first-mandopop-global-ambassador-for-dior
+Landing logo - https://discover.lottedutyfree.com.au/ldf-jay-chou-carnival-2024-en/
+
 Products: 
     - https://www.phantacico.com/products/j-carnival-wuhan-limited-concert-poster-tee
     - https://www.phantacico.com/products/j-carnival-shanghai-limited-pt1-tee-pink
@@ -73,6 +76,18 @@ Products:
     - https://www.jay-ms.com/collections/jayalbum/products/15th-vinyl
     - https://www.jay-ms.com/collections/jayalbum/products/ep-mv-vcd
     - https://www.jay-ms.com/products/carnival-2025?variant=42841856835649
+Album:
+    - https://www.jay-ms.com/products/2007-8-cd-dvd
+    - https://www.jay-ms.com/products/2001-2-cd
+    - https://www.jay-ms.com/products/15
+    - https://www.jay-ms.com/products/2005-6-11-cd-dvd
+Spotify links:
+    - https://open.spotify.com/album/4stTYRQWkrNj9BOJCwuXUT
+    - https://open.spotify.com/album/2QtCt02mqDZBpyDAZW6JzC
+    - https://open.spotify.com/album/5JNrPPT60TzrqBxsY3hn0A
+    - https://open.spotify.com/album/1TborQGeHwJaEjPnUR9siC
+youtube video:
+    -https://www.youtube.com/watch?v=LrabOJbMLy8&list=RDLrabOJbMLy8&start_radio=1
 
 ### Acknowledgements
 
