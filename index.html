@@ -48,7 +48,7 @@
 
     <section class="landing-poster">
         <img src="img/logo.png" class="landing-logo" alt="Logo">
-        <button class="scroll-down-btn" onclick="scrollToSection()">View Show Dates</button>
+        <button class="scroll-btn" onclick="scrollToSection()">View Show Dates</button>
     </section>
 
     <!-- ========== EVENTS SECTION ========== -->
@@ -151,7 +151,7 @@
     </section>
     <!-- ========== EVENTS END ========== -->
 
-    <!-- ========== AUDIO START ========== -->
+    <!-- ========== COLLECTIONS START ========== -->
     <section id="collections" class="mv-audio-section">
 
     <h2 class="section-title">collections</h2>
@@ -222,10 +222,11 @@
         </div>
 
     </div>
-    <div class="bottom-btn-container">
+        <div class="bottom-btn-container">
             <a href="concert.html" class="bottom-btn">view more</a>
         </div>
-</section>
+    </section>
+    <!-- ========== COLLECTIONS END ========== -->
 
     <!-- ========== STORE SECTION ========== -->
     <section id="store" class="store-section">
@@ -277,11 +278,29 @@
 
         </div>
 
-        <div class="more-container">
-            <a href="more.html" class="more-btn">more</a>
+        <div class="bottom-btn-container">
+            <a href="concert.html" class="bottom-btn">view more</a>
         </div>
     </section>
     <!-- ========== STORE END ========== -->
+
+    <!-- ========== SUBSCRIBTION SECTION ========== -->
+    <section class="email-section">
+    <div class="email-container">
+        <h2 class="email-title">Stay Updated</h2>
+        <p class="email-subtitle">Get the latest drops delivered to your inbox.</p>
+
+        <form id="emailForm" class="email-form">
+        <input
+            type="email"
+            id="emailInput"
+            class="email-input"
+            placeholder="Enter your email"
+        />
+        <button type="submit" class="email-btn">Subscribe</button>
+        </form>
+    </div>
+    </section>
     
     <!-- ========== FOOTER ========== -->
     <footer>
