@@ -1,5 +1,5 @@
 # Asg1-ID 
-https://j3rryng.github.io/Asg1-ID/
+[https://j3rryng.github.io/Asg1-ID/](https://github.com/j3rryng/Asg1-ID)
 
 This website is intended for a website of Jay Chou, which includes a store, album catalog, future shows and socials. This webiste is to promote and create an english platform for fans to get in touch with him, his merchandise and style. Ultimately this website is to generate revenue and to open a window for people to purchase Jay Chou's merchandise. utimaltely the pages is on a one full scale page format. So its more visually appealsing
 
